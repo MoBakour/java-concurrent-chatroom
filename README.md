@@ -1,4 +1,4 @@
-# SWE002 - Concurrent and Real-Time Programming in Java
+# Concurrent and Real-Time Programming in Java
 
 ## Midterm Project: Java Network Chat Room
 
